@@ -1,0 +1,12 @@
+# Godot 快取
+.godot/
+*.tmp
+
+# macOS
+.DS_Store
+
+# Higgsfield 原始下載暫存(已處理歸檔,不進版控)
+assets/unsorted/
+
+# 舊版素材備份(本機保留即可)
+assets/legacy/
